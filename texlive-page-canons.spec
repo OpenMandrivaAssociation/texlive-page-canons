@@ -1,9 +1,9 @@
 %global tl_name page-canons
-%global tl_revision 79093
+%global tl_revision 79829
 
 Name:		texlive-%{tl_name}
 Epoch:		1
-Version:	3.9.3
+Version:	3.9.4
 Release:	%{tl_revision}.1
 Summary:	Classical page-layout canons with margin-note support
 Group:		Publishing
@@ -20,6 +20,6 @@ This package implements classical page-layout canons with in-house
 margin-note and sidenote support. Its only declared runtime dependency
 is geometry; all other functionality is self-contained. Inclusions: four
 margin modes (symmetric, antisymmetric, right, left); gutter support
-with two calculation modes; a fullwidth environment; exported dimensions
-for margin-aware content.
+with two calculation modes; support for bleed and trim; a fullwidth
+environment; exported dimensions for margin-aware content.
 
